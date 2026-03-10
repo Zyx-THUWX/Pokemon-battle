@@ -1,0 +1,1804 @@
+{
+  "flutter mane": {
+    "abilities": [
+      "protosynthesis"
+    ],
+    "items": [
+      "choicespecs",
+      "boosterenergy",
+      "focussash"
+    ],
+    "moves": [
+      "moonblast",
+      "shadowball",
+      "dazzlinggleam",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "incineroar": {
+    "abilities": [
+      "intimidate",
+      "blaze"
+    ],
+    "items": [
+      "sitrusberry",
+      "assaultvest",
+      "safetygoggles"
+    ],
+    "moves": [
+      "fakeout",
+      "flareblitz",
+      "partingshot",
+      "knockoff"
+    ],
+    "teratypes": []
+  },
+  "ogerpon-wellspring": {
+    "abilities": [
+      "waterabsorb"
+    ],
+    "items": [
+      "wellspringmask"
+    ],
+    "moves": [
+      "ivycudgel",
+      "spikyshield",
+      "followme",
+      "hornleech"
+    ],
+    "teratypes": []
+  },
+  "tornadus": {
+    "abilities": [
+      "prankster",
+      "defiant"
+    ],
+    "items": [
+      "covertcloak",
+      "rockyhelmet",
+      "mentalherb"
+    ],
+    "moves": [
+      "tailwind",
+      "bleakwindstorm",
+      "protect",
+      "raindance"
+    ],
+    "teratypes": []
+  },
+  "raging bolt": {
+    "abilities": [
+      "protosynthesis"
+    ],
+    "items": [
+      "leftovers",
+      "assaultvest",
+      "safetygoggles"
+    ],
+    "moves": [
+      "thunderclap",
+      "protect",
+      "thunderbolt",
+      "dragonpulse"
+    ],
+    "teratypes": []
+  },
+  "urshifu-rapid-strike": {
+    "abilities": [
+      "unseenfist"
+    ],
+    "items": [
+      "choicescarf",
+      "mysticwater",
+      "focussash"
+    ],
+    "moves": [
+      "surgingstrikes",
+      "closecombat",
+      "aquajet",
+      "uturn"
+    ],
+    "teratypes": []
+  },
+  "urshifu": {
+    "abilities": [
+      "unseenfist"
+    ],
+    "items": [
+      "focussash",
+      "choiceband",
+      "choicescarf"
+    ],
+    "moves": [
+      "wickedblow",
+      "closecombat",
+      "suckerpunch",
+      "detect"
+    ],
+    "teratypes": []
+  },
+  "chien-pao": {
+    "abilities": [
+      "swordofruin"
+    ],
+    "items": [
+      "focussash",
+      "lifeorb",
+      "clearamulet"
+    ],
+    "moves": [
+      "protect",
+      "suckerpunch",
+      "sacredsword",
+      "icespinner"
+    ],
+    "teratypes": []
+  },
+  "rillaboom": {
+    "abilities": [
+      "grassysurge",
+      "overgrow"
+    ],
+    "items": [
+      "assaultvest",
+      "miracleseed",
+      "grassyseed"
+    ],
+    "moves": [
+      "grassyglide",
+      "fakeout",
+      "woodhammer",
+      "uturn"
+    ],
+    "teratypes": []
+  },
+  "amoonguss": {
+    "abilities": [
+      "regenerator",
+      "effectspore"
+    ],
+    "items": [
+      "sitrusberry",
+      "rockyhelmet",
+      "mentalherb"
+    ],
+    "moves": [
+      "spore",
+      "ragepowder",
+      "pollenpuff",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "landorus": {
+    "abilities": [
+      "sheerforce",
+      "sandforce"
+    ],
+    "items": [
+      "lifeorb",
+      "choicespecs",
+      "softsand"
+    ],
+    "moves": [
+      "sludgebomb",
+      "protect",
+      "earthpower",
+      "sandsearstorm"
+    ],
+    "teratypes": []
+  },
+  "farigiraf": {
+    "abilities": [
+      "armortail",
+      "sapsipper",
+      "cudchew"
+    ],
+    "items": [
+      "sitrusberry",
+      "throatspray",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "trickroom",
+      "helpinghand",
+      "dazzlinggleam",
+      "psychic"
+    ],
+    "teratypes": []
+  },
+  "ursaluna-bloodmoon": {
+    "abilities": [
+      "mindseye"
+    ],
+    "items": [
+      "lifeorb",
+      "silkscarf",
+      "assaultvest"
+    ],
+    "moves": [
+      "bloodmoon",
+      "hypervoice",
+      "earthpower",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "entei": {
+    "abilities": [
+      "innerfocus",
+      "pressure"
+    ],
+    "items": [
+      "assaultvest",
+      "choiceband",
+      "lifeorb"
+    ],
+    "moves": [
+      "sacredfire",
+      "extremespeed",
+      "stompingtantrum",
+      "snarl"
+    ],
+    "teratypes": []
+  },
+  "indeedee-f": {
+    "abilities": [
+      "psychicsurge",
+      "owntempo",
+      "synchronize"
+    ],
+    "items": [
+      "rockyhelmet",
+      "psychicseed",
+      "sitrusberry"
+    ],
+    "moves": [
+      "followme",
+      "helpinghand",
+      "trickroom",
+      "dazzlinggleam"
+    ],
+    "teratypes": []
+  },
+  "chi-yu": {
+    "abilities": [
+      "beadsofruin"
+    ],
+    "items": [
+      "choicespecs",
+      "choicescarf",
+      "focussash"
+    ],
+    "moves": [
+      "heatwave",
+      "darkpulse",
+      "snarl",
+      "overheat"
+    ],
+    "teratypes": []
+  },
+  "dragonite": {
+    "abilities": [
+      "innerfocus",
+      "multiscale"
+    ],
+    "items": [
+      "choiceband",
+      "assaultvest",
+      "clearamulet"
+    ],
+    "moves": [
+      "extremespeed",
+      "stompingtantrum",
+      "outrage",
+      "aerialace"
+    ],
+    "teratypes": []
+  },
+  "glimmora": {
+    "abilities": [
+      "toxicdebris",
+      "corrosion"
+    ],
+    "items": [
+      "powerherb",
+      "focussash",
+      "sitrusberry"
+    ],
+    "moves": [
+      "spikyshield",
+      "sludgebomb",
+      "meteorbeam",
+      "earthpower"
+    ],
+    "teratypes": []
+  },
+  "dondozo": {
+    "abilities": [
+      "unaware",
+      "oblivious",
+      "waterveil"
+    ],
+    "items": [
+      "leftovers",
+      "rockyhelmet",
+      "clearamulet"
+    ],
+    "moves": [
+      "protect",
+      "wavecrash",
+      "earthquake",
+      "orderup"
+    ],
+    "teratypes": []
+  },
+  "ogerpon-hearthflame": {
+    "abilities": [
+      "moldbreaker"
+    ],
+    "items": [
+      "hearthflamemask"
+    ],
+    "moves": [
+      "ivycudgel",
+      "spikyshield",
+      "followme",
+      "woodhammer"
+    ],
+    "teratypes": []
+  },
+  "tatsugiri": {
+    "abilities": [
+      "commander",
+      "stormdrain"
+    ],
+    "items": [
+      "choicescarf",
+      "focussash",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "dracometeor",
+      "muddywater",
+      "icywind",
+      "dragonpulse"
+    ],
+    "teratypes": []
+  },
+  "gholdengo": {
+    "abilities": [
+      "goodasgold"
+    ],
+    "items": [
+      "choicespecs",
+      "leftovers",
+      "metalcoat"
+    ],
+    "moves": [
+      "makeitrain",
+      "shadowball",
+      "protect",
+      "nastyplot"
+    ],
+    "teratypes": []
+  },
+  "iron crown": {
+    "abilities": [
+      "quarkdrive"
+    ],
+    "items": [
+      "boosterenergy",
+      "lifeorb",
+      "choicescarf"
+    ],
+    "moves": [
+      "tachyoncutter",
+      "expandingforce",
+      "protect",
+      "terablast"
+    ],
+    "teratypes": []
+  },
+  "archaludon": {
+    "abilities": [
+      "stamina",
+      "stalwart",
+      "sturdy"
+    ],
+    "items": [
+      "assaultvest",
+      "leftovers",
+      "powerherb"
+    ],
+    "moves": [
+      "bodypress",
+      "electroshot",
+      "flashcannon",
+      "dracometeor"
+    ],
+    "teratypes": []
+  },
+  "iron hands": {
+    "abilities": [
+      "quarkdrive"
+    ],
+    "items": [
+      "assaultvest",
+      "clearamulet",
+      "sitrusberry"
+    ],
+    "moves": [
+      "fakeout",
+      "wildcharge",
+      "drainpunch",
+      "heavyslam"
+    ],
+    "teratypes": []
+  },
+  "kingambit": {
+    "abilities": [
+      "defiant",
+      "supremeoverlord",
+      "pressure"
+    ],
+    "items": [
+      "blackglasses",
+      "assaultvest",
+      "safetygoggles"
+    ],
+    "moves": [
+      "suckerpunch",
+      "kowtowcleave",
+      "protect",
+      "swordsdance"
+    ],
+    "teratypes": []
+  },
+  "gouging fire": {
+    "abilities": [
+      "protosynthesis"
+    ],
+    "items": [
+      "boosterenergy",
+      "clearamulet",
+      "sitrusberry"
+    ],
+    "moves": [
+      "burningbulwark",
+      "breakingswipe",
+      "heatcrash",
+      "howl"
+    ],
+    "teratypes": []
+  },
+  "torkoal": {
+    "abilities": [
+      "drought",
+      "whitesmoke",
+      "shellarmor"
+    ],
+    "items": [
+      "charcoal",
+      "choicespecs",
+      "ejectpack"
+    ],
+    "moves": [
+      "eruption",
+      "protect",
+      "earthpower",
+      "heatwave"
+    ],
+    "teratypes": []
+  },
+  "whimsicott": {
+    "abilities": [
+      "prankster",
+      "chlorophyll",
+      "infiltrator"
+    ],
+    "items": [
+      "covertcloak",
+      "focussash",
+      "mentalherb"
+    ],
+    "moves": [
+      "tailwind",
+      "moonblast",
+      "encore",
+      "sunnyday"
+    ],
+    "teratypes": []
+  },
+  "landorus-therian": {
+    "abilities": [
+      "intimidate"
+    ],
+    "items": [
+      "choicescarf",
+      "choiceband",
+      "clearamulet"
+    ],
+    "moves": [
+      "uturn",
+      "stompingtantrum",
+      "rockslide",
+      "terablast"
+    ],
+    "teratypes": []
+  },
+  "cresselia": {
+    "abilities": [
+      "levitate"
+    ],
+    "items": [
+      "safetygoggles",
+      "mentalherb",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "lunarblessing",
+      "trickroom",
+      "moonblast",
+      "helpinghand"
+    ],
+    "teratypes": []
+  },
+  "pelipper": {
+    "abilities": [
+      "drizzle",
+      "keeneye",
+      "raindish"
+    ],
+    "items": [
+      "focussash",
+      "damprock",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "hurricane",
+      "tailwind",
+      "wideguard",
+      "weatherball"
+    ],
+    "teratypes": []
+  },
+  "ursaluna": {
+    "abilities": [
+      "guts",
+      "bulletproof",
+      "unnerve"
+    ],
+    "items": [
+      "flameorb",
+      "assaultvest",
+      "clearamulet"
+    ],
+    "moves": [
+      "facade",
+      "protect",
+      "earthquake",
+      "headlongrush"
+    ],
+    "teratypes": []
+  },
+  "metagross": {
+    "abilities": [
+      "clearbody",
+      "lightmetal"
+    ],
+    "items": [
+      "assaultvest",
+      "choiceband",
+      "lifeorb"
+    ],
+    "moves": [
+      "bulletpunch",
+      "psychicfangs",
+      "heavyslam",
+      "stompingtantrum"
+    ],
+    "teratypes": []
+  },
+  "ogerpon": {
+    "abilities": [
+      "defiant"
+    ],
+    "items": [
+      "covertcloak",
+      "lifeorb",
+      "focussash"
+    ],
+    "moves": [
+      "ivycudgel",
+      "spikyshield",
+      "followme",
+      "superpower"
+    ],
+    "teratypes": []
+  },
+  "arcanine-hisui": {
+    "abilities": [
+      "intimidate",
+      "rockhead",
+      "flashfire"
+    ],
+    "items": [
+      "choiceband",
+      "assaultvest",
+      "choicescarf"
+    ],
+    "moves": [
+      "flareblitz",
+      "rockslide",
+      "extremespeed",
+      "headsmash"
+    ],
+    "teratypes": []
+  },
+  "walking wake": {
+    "abilities": [
+      "protosynthesis"
+    ],
+    "items": [
+      "lifeorb",
+      "boosterenergy",
+      "choicespecs"
+    ],
+    "moves": [
+      "hydrosteam",
+      "flamethrower",
+      "dracometeor",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "roaring moon": {
+    "abilities": [
+      "protosynthesis"
+    ],
+    "items": [
+      "boosterenergy",
+      "choiceband",
+      "clearamulet"
+    ],
+    "moves": [
+      "knockoff",
+      "protect",
+      "acrobatics",
+      "tailwind"
+    ],
+    "teratypes": []
+  },
+  "ting-lu": {
+    "abilities": [
+      "vesselofruin"
+    ],
+    "items": [
+      "assaultvest",
+      "leftovers",
+      "sitrusberry"
+    ],
+    "moves": [
+      "stompingtantrum",
+      "ruination",
+      "heavyslam",
+      "snarl"
+    ],
+    "teratypes": []
+  },
+  "ogerpon-cornerstone": {
+    "abilities": [
+      "sturdy"
+    ],
+    "items": [
+      "cornerstonemask"
+    ],
+    "moves": [
+      "ivycudgel",
+      "spikyshield",
+      "followme",
+      "woodhammer"
+    ],
+    "teratypes": []
+  },
+  "primarina": {
+    "abilities": [
+      "liquidvoice",
+      "torrent"
+    ],
+    "items": [
+      "assaultvest",
+      "throatspray",
+      "leftovers"
+    ],
+    "moves": [
+      "hypervoice",
+      "moonblast",
+      "protect",
+      "dazzlinggleam"
+    ],
+    "teratypes": []
+  },
+  "latias": {
+    "abilities": [
+      "levitate"
+    ],
+    "items": [
+      "rockyhelmet",
+      "safetygoggles",
+      "sitrusberry"
+    ],
+    "moves": [
+      "mistball",
+      "tailwind",
+      "recover",
+      "icebeam"
+    ],
+    "teratypes": []
+  },
+  "annihilape": {
+    "abilities": [
+      "defiant",
+      "vitalspirit",
+      "innerfocus"
+    ],
+    "items": [
+      "choicescarf",
+      "leftovers",
+      "sitrusberry"
+    ],
+    "moves": [
+      "ragefist",
+      "drainpunch",
+      "protect",
+      "bulkup"
+    ],
+    "teratypes": []
+  },
+  "regidrago": {
+    "abilities": [
+      "dragonsmaw"
+    ],
+    "items": [
+      "dragonfang",
+      "choicescarf",
+      "dracoplate"
+    ],
+    "moves": [
+      "dragonenergy",
+      "earthpower",
+      "protect",
+      "dracometeor"
+    ],
+    "teratypes": []
+  },
+  "porygon2": {
+    "abilities": [
+      "download",
+      "trace",
+      "analytic"
+    ],
+    "items": [
+      "eviolite",
+      "silkscarf",
+      "leftovers"
+    ],
+    "moves": [
+      "trickroom",
+      "recover",
+      "icebeam",
+      "terablast"
+    ],
+    "teratypes": []
+  },
+  "hatterene": {
+    "abilities": [
+      "magicbounce",
+      "healer",
+      "anticipation"
+    ],
+    "items": [
+      "lifeorb",
+      "mindplate",
+      "covertcloak"
+    ],
+    "moves": [
+      "dazzlinggleam",
+      "trickroom",
+      "expandingforce",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "iron bundle": {
+    "abilities": [
+      "quarkdrive"
+    ],
+    "items": [
+      "boosterenergy",
+      "focussash",
+      "choicespecs"
+    ],
+    "moves": [
+      "freezedry",
+      "protect",
+      "icywind",
+      "hydropump"
+    ],
+    "teratypes": []
+  },
+  "heatran": {
+    "abilities": [
+      "flashfire",
+      "flamebody"
+    ],
+    "items": [
+      "assaultvest",
+      "leftovers",
+      "lifeorb"
+    ],
+    "moves": [
+      "earthpower",
+      "heatwave",
+      "flashcannon",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "tyranitar": {
+    "abilities": [
+      "sandstream",
+      "unnerve"
+    ],
+    "items": [
+      "assaultvest",
+      "choiceband",
+      "weaknesspolicy"
+    ],
+    "moves": [
+      "rockslide",
+      "knockoff",
+      "terablast",
+      "lowkick"
+    ],
+    "teratypes": []
+  },
+  "sinistcha": {
+    "abilities": [
+      "hospitality",
+      "heatproof"
+    ],
+    "items": [
+      "rockyhelmet",
+      "sitrusberry",
+      "leftovers"
+    ],
+    "moves": [
+      "matchagotcha",
+      "ragepowder",
+      "trickroom",
+      "strengthsap"
+    ],
+    "teratypes": []
+  },
+  "armarouge": {
+    "abilities": [
+      "flashfire",
+      "weakarmor"
+    ],
+    "items": [
+      "weaknesspolicy",
+      "lifeorb",
+      "powerherb"
+    ],
+    "moves": [
+      "expandingforce",
+      "heatwave",
+      "protect",
+      "trickroom"
+    ],
+    "teratypes": []
+  },
+  "ninetales-alola": {
+    "abilities": [
+      "snowwarning",
+      "snowcloak"
+    ],
+    "items": [
+      "lightclay",
+      "focussash",
+      "lifeorb"
+    ],
+    "moves": [
+      "auroraveil",
+      "blizzard",
+      "protect",
+      "moonblast"
+    ],
+    "teratypes": []
+  },
+  "grimmsnarl": {
+    "abilities": [
+      "prankster",
+      "pickpocket",
+      "frisk"
+    ],
+    "items": [
+      "lightclay",
+      "covertcloak",
+      "focussash"
+    ],
+    "moves": [
+      "lightscreen",
+      "reflect",
+      "spiritbreak",
+      "partingshot"
+    ],
+    "teratypes": []
+  },
+  "moltres-galar": {
+    "abilities": [
+      "berserk"
+    ],
+    "items": [
+      "sitrusberry",
+      "weaknesspolicy",
+      "blackglasses"
+    ],
+    "moves": [
+      "fierywrath",
+      "airslash",
+      "nastyplot",
+      "tailwind"
+    ],
+    "teratypes": []
+  },
+  "smeargle": {
+    "abilities": [
+      "moody",
+      "owntempo",
+      "technician"
+    ],
+    "items": [
+      "focussash",
+      "choicescarf",
+      "brightpowder"
+    ],
+    "moves": [
+      "spore",
+      "followme",
+      "fakeout",
+      "wideguard"
+    ],
+    "teratypes": []
+  },
+  "dragapult": {
+    "abilities": [
+      "clearbody",
+      "cursedbody",
+      "infiltrator"
+    ],
+    "items": [
+      "choiceband",
+      "sitrusberry",
+      "lightclay"
+    ],
+    "moves": [
+      "dragondarts",
+      "terablast",
+      "phantomforce",
+      "uturn"
+    ],
+    "teratypes": []
+  },
+  "goodra-hisui": {
+    "abilities": [
+      "sapsipper",
+      "shellarmor",
+      "gooey"
+    ],
+    "items": [
+      "assaultvest",
+      "leftovers",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "heavyslam",
+      "icebeam",
+      "dracometeor",
+      "thunderbolt"
+    ],
+    "teratypes": []
+  },
+  "baxcalibur": {
+    "abilities": [
+      "thermalexchange",
+      "icebody"
+    ],
+    "items": [
+      "clearamulet",
+      "loadeddice",
+      "lifeorb"
+    ],
+    "moves": [
+      "protect",
+      "glaiverush",
+      "iceshard",
+      "iciclecrash"
+    ],
+    "teratypes": []
+  },
+  "thundurus": {
+    "abilities": [
+      "prankster",
+      "defiant"
+    ],
+    "items": [
+      "covertcloak",
+      "mentalherb",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "wildboltstorm",
+      "eerieimpulse",
+      "thunderwave",
+      "scaryface"
+    ],
+    "teratypes": []
+  },
+  "araquanid": {
+    "abilities": [
+      "waterbubble",
+      "waterabsorb"
+    ],
+    "items": [
+      "clearamulet",
+      "mysticwater",
+      "safetygoggles"
+    ],
+    "moves": [
+      "liquidation",
+      "protect",
+      "wideguard",
+      "leechlife"
+    ],
+    "teratypes": []
+  },
+  "gallade": {
+    "abilities": [
+      "sharpness",
+      "steadfast",
+      "justified"
+    ],
+    "items": [
+      "clearamulet",
+      "focussash",
+      "lifeorb"
+    ],
+    "moves": [
+      "sacredsword",
+      "psychocut",
+      "trickroom",
+      "wideguard"
+    ],
+    "teratypes": []
+  },
+  "lilligant-hisui": {
+    "abilities": [
+      "chlorophyll",
+      "hustle",
+      "leafguard"
+    ],
+    "items": [
+      "focussash",
+      "covertcloak",
+      "clearamulet"
+    ],
+    "moves": [
+      "closecombat",
+      "afteryou",
+      "sleeppowder",
+      "solarblade"
+    ],
+    "teratypes": []
+  },
+  "zapdos-galar": {
+    "abilities": [
+      "defiant"
+    ],
+    "items": [
+      "choicescarf",
+      "sitrusberry",
+      "covertcloak"
+    ],
+    "moves": [
+      "bravebird",
+      "uturn",
+      "closecombat",
+      "thunderouskick"
+    ],
+    "teratypes": []
+  },
+  "scream tail": {
+    "abilities": [
+      "protosynthesis"
+    ],
+    "items": [
+      "boosterenergy",
+      "mentalherb",
+      "leftovers"
+    ],
+    "moves": [
+      "disable",
+      "encore",
+      "protect",
+      "dazzlinggleam"
+    ],
+    "teratypes": []
+  },
+  "indeedee": {
+    "abilities": [
+      "psychicsurge",
+      "innerfocus",
+      "synchronize"
+    ],
+    "items": [
+      "choicescarf",
+      "focussash",
+      "choicespecs"
+    ],
+    "moves": [
+      "expandingforce",
+      "dazzlinggleam",
+      "hypervoice",
+      "gravity"
+    ],
+    "teratypes": []
+  },
+  "corviknight": {
+    "abilities": [
+      "mirrorarmor",
+      "pressure",
+      "unnerve"
+    ],
+    "items": [
+      "rockyhelmet",
+      "leftovers",
+      "covertcloak"
+    ],
+    "moves": [
+      "bravebird",
+      "tailwind",
+      "roost",
+      "ironhead"
+    ],
+    "teratypes": []
+  },
+  "terrakion": {
+    "abilities": [
+      "justified"
+    ],
+    "items": [
+      "covertcloak",
+      "clearamulet",
+      "lifeorb"
+    ],
+    "moves": [
+      "rockslide",
+      "protect",
+      "closecombat",
+      "sacredsword"
+    ],
+    "teratypes": []
+  },
+  "registeel": {
+    "abilities": [
+      "clearbody",
+      "lightmetal"
+    ],
+    "items": [
+      "leftovers",
+      "shucaberry",
+      "safetygoggles"
+    ],
+    "moves": [
+      "bodypress",
+      "irondefense",
+      "protect",
+      "heavyslam"
+    ],
+    "teratypes": []
+  },
+  "okidogi": {
+    "abilities": [
+      "guarddog",
+      "toxicchain"
+    ],
+    "items": [
+      "assaultvest",
+      "sitrusberry",
+      "leftovers"
+    ],
+    "moves": [
+      "drainpunch",
+      "knockoff",
+      "poisonjab",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "flamigo": {
+    "abilities": [
+      "costar",
+      "scrappy",
+      "tangledfeet"
+    ],
+    "items": [
+      "whiteherb",
+      "sitrusberry",
+      "lifeorb"
+    ],
+    "moves": [
+      "closecombat",
+      "bravebird",
+      "roost",
+      "wideguard"
+    ],
+    "teratypes": []
+  },
+  "comfey": {
+    "abilities": [
+      "triage",
+      "flowerveil",
+      "naturalcure"
+    ],
+    "items": [
+      "sitrusberry",
+      "rockyhelmet",
+      "mentalherb"
+    ],
+    "moves": [
+      "drainingkiss",
+      "floralhealing",
+      "protect",
+      "trickroom"
+    ],
+    "teratypes": []
+  },
+  "volcarona": {
+    "abilities": [
+      "flamebody",
+      "swarm"
+    ],
+    "items": [
+      "leftovers",
+      "rockyhelmet",
+      "sitrusberry"
+    ],
+    "moves": [
+      "protect",
+      "quiverdance",
+      "gigadrain",
+      "heatwave"
+    ],
+    "teratypes": []
+  },
+  "iron boulder": {
+    "abilities": [
+      "quarkdrive"
+    ],
+    "items": [
+      "boosterenergy",
+      "clearamulet",
+      "lifeorb"
+    ],
+    "moves": [
+      "mightycleave",
+      "protect",
+      "swordsdance",
+      "sacredsword"
+    ],
+    "teratypes": []
+  },
+  "tinkaton": {
+    "abilities": [
+      "moldbreaker",
+      "owntempo",
+      "pickpocket"
+    ],
+    "items": [
+      "clearamulet",
+      "safetygoggles",
+      "covertcloak"
+    ],
+    "moves": [
+      "fakeout",
+      "gigatonhammer",
+      "protect",
+      "quash"
+    ],
+    "teratypes": []
+  },
+  "muk-alola": {
+    "abilities": [
+      "powerofalchemy",
+      "gluttony",
+      "poisontouch"
+    ],
+    "items": [
+      "leftovers",
+      "blacksludge",
+      "aguavberry"
+    ],
+    "moves": [
+      "minimize",
+      "knockoff",
+      "protect",
+      "toxic"
+    ],
+    "teratypes": []
+  },
+  "gyarados": {
+    "abilities": [
+      "intimidate",
+      "moxie"
+    ],
+    "items": [
+      "sitrusberry",
+      "aguavberry",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "waterfall",
+      "taunt",
+      "thunderwave",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "regieleki": {
+    "abilities": [
+      "transistor"
+    ],
+    "items": [
+      "focussash",
+      "magnet",
+      "aguavberry"
+    ],
+    "moves": [
+      "electroweb",
+      "thunderbolt",
+      "protect",
+      "terablast"
+    ],
+    "teratypes": []
+  },
+  "excadrill": {
+    "abilities": [
+      "sandrush",
+      "moldbreaker",
+      "sandforce"
+    ],
+    "items": [
+      "clearamulet",
+      "focussash",
+      "lifeorb"
+    ],
+    "moves": [
+      "ironhead",
+      "protect",
+      "highhorsepower",
+      "rockslide"
+    ],
+    "teratypes": []
+  },
+  "basculegion": {
+    "abilities": [
+      "swiftswim",
+      "adaptability",
+      "moldbreaker"
+    ],
+    "items": [
+      "lifeorb",
+      "choicescarf",
+      "mysticwater"
+    ],
+    "moves": [
+      "lastrespects",
+      "wavecrash",
+      "aquajet",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "lycanroc": {
+    "abilities": [
+      "sandrush",
+      "steadfast",
+      "keeneye"
+    ],
+    "items": [
+      "focussash",
+      "choiceband",
+      "lifeorb"
+    ],
+    "moves": [
+      "rockslide",
+      "closecombat",
+      "protect",
+      "accelerock"
+    ],
+    "teratypes": []
+  },
+  "suicune": {
+    "abilities": [
+      "innerfocus",
+      "pressure"
+    ],
+    "items": [
+      "leftovers",
+      "sitrusberry",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "scald",
+      "tailwind",
+      "snarl",
+      "icywind"
+    ],
+    "teratypes": []
+  },
+  "maushold": {
+    "abilities": [
+      "friendguard",
+      "technician",
+      "cheekpouch"
+    ],
+    "items": [
+      "widelens",
+      "focussash",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "followme",
+      "protect",
+      "beatup",
+      "populationbomb"
+    ],
+    "teratypes": []
+  },
+  "kommo-o": {
+    "abilities": [
+      "overcoat",
+      "bulletproof",
+      "soundproof"
+    ],
+    "items": [
+      "leftovers",
+      "throatspray",
+      "sitrusberry"
+    ],
+    "moves": [
+      "protect",
+      "bodypress",
+      "irondefense",
+      "ironhead"
+    ],
+    "teratypes": []
+  },
+  "enamorus-therian": {
+    "abilities": [
+      "overcoat"
+    ],
+    "items": [
+      "choicespecs",
+      "lifeorb",
+      "fairyfeather"
+    ],
+    "moves": [
+      "earthpower",
+      "dazzlinggleam",
+      "moonblast",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "sneasler": {
+    "abilities": [
+      "unburden",
+      "poisontouch",
+      "pressure"
+    ],
+    "items": [
+      "psychicseed",
+      "grassyseed",
+      "assaultvest"
+    ],
+    "moves": [
+      "closecombat",
+      "direclaw",
+      "rockslide",
+      "protect"
+    ],
+    "teratypes": []
+  },
+  "sylveon": {
+    "abilities": [
+      "pixilate",
+      "cutecharm"
+    ],
+    "items": [
+      "choicespecs",
+      "throatspray",
+      "fairyfeather"
+    ],
+    "moves": [
+      "hypervoice",
+      "quickattack",
+      "hyperbeam",
+      "sleeptalk"
+    ],
+    "teratypes": []
+  },
+  "milotic": {
+    "abilities": [
+      "competitive",
+      "marvelscale",
+      "cutecharm"
+    ],
+    "items": [
+      "leftovers",
+      "assaultvest",
+      "sitrusberry"
+    ],
+    "moves": [
+      "scald",
+      "protect",
+      "icebeam",
+      "icywind"
+    ],
+    "teratypes": []
+  },
+  "latios": {
+    "abilities": [
+      "levitate"
+    ],
+    "items": [
+      "souldew",
+      "rockyhelmet",
+      "focussash"
+    ],
+    "moves": [
+      "lusterpurge",
+      "dracometeor",
+      "protect",
+      "tailwind"
+    ],
+    "teratypes": []
+  },
+  "clefairy": {
+    "abilities": [
+      "friendguard",
+      "cutecharm",
+      "magicguard"
+    ],
+    "items": [
+      "eviolite",
+      "leftovers",
+      "nothing"
+    ],
+    "moves": [
+      "followme",
+      "protect",
+      "helpinghand",
+      "healpulse"
+    ],
+    "teratypes": []
+  },
+  "dusclops": {
+    "abilities": [
+      "frisk",
+      "pressure"
+    ],
+    "items": [
+      "eviolite",
+      "lightclay",
+      "nothing"
+    ],
+    "moves": [
+      "trickroom",
+      "nightshade",
+      "painsplit",
+      "willowisp"
+    ],
+    "teratypes": []
+  },
+  "oranguru": {
+    "abilities": [
+      "innerfocus",
+      "symbiosis",
+      "telepathy"
+    ],
+    "items": [
+      "mentalherb",
+      "silkscarf",
+      "sitrusberry"
+    ],
+    "moves": [
+      "trickroom",
+      "instruct",
+      "protect",
+      "psychic"
+    ],
+    "teratypes": []
+  },
+  "gastrodon": {
+    "abilities": [
+      "stormdrain",
+      "stickyhold",
+      "sandforce"
+    ],
+    "items": [
+      "leftovers",
+      "sitrusberry",
+      "focussash"
+    ],
+    "moves": [
+      "earthpower",
+      "protect",
+      "yawn",
+      "icebeam"
+    ],
+    "teratypes": []
+  },
+  "weezing": {
+    "abilities": [
+      "neutralizinggas",
+      "levitate",
+      "stench"
+    ],
+    "items": [
+      "sitrusberry",
+      "leftovers",
+      "airballoon"
+    ],
+    "moves": [
+      "protect",
+      "willowisp",
+      "taunt",
+      "sludgebomb"
+    ],
+    "teratypes": []
+  },
+  "zoroark-hisui": {
+    "abilities": [
+      "illusion"
+    ],
+    "items": [
+      "focussash",
+      "choicespecs",
+      "lifeorb"
+    ],
+    "moves": [
+      "hypervoice",
+      "shadowball",
+      "grassknot",
+      "comeuppance"
+    ],
+    "teratypes": []
+  },
+  "scizor": {
+    "abilities": [
+      "technician",
+      "swarm",
+      "lightmetal"
+    ],
+    "items": [
+      "clearamulet",
+      "rockyhelmet",
+      "choiceband"
+    ],
+    "moves": [
+      "bulletpunch",
+      "protect",
+      "bugbite",
+      "closecombat"
+    ],
+    "teratypes": []
+  },
+  "tsareena": {
+    "abilities": [
+      "queenlymajesty",
+      "leafguard",
+      "sweetveil"
+    ],
+    "items": [
+      "widelens",
+      "assaultvest",
+      "choiceband"
+    ],
+    "moves": [
+      "tripleaxel",
+      "powerwhip",
+      "protect",
+      "highjumpkick"
+    ],
+    "teratypes": []
+  },
+  "venusaur": {
+    "abilities": [
+      "chlorophyll",
+      "overgrow"
+    ],
+    "items": [
+      "lifeorb",
+      "widelens",
+      "focussash"
+    ],
+    "moves": [
+      "protect",
+      "sludgebomb",
+      "sleeppowder",
+      "weatherball"
+    ],
+    "teratypes": []
+  },
+  "magmar": {
+    "abilities": [
+      "flamebody",
+      "vitalspirit"
+    ],
+    "items": [
+      "eviolite",
+      "covertcloak",
+      "rockyhelmet"
+    ],
+    "moves": [
+      "followme",
+      "helpinghand",
+      "protect",
+      "overheat"
+    ],
+    "teratypes": []
+  },
+  "gothitelle": {
+    "abilities": [
+      "shadowtag",
+      "competitive",
+      "frisk"
+    ],
+    "items": [
+      "sitrusberry",
+      "mentalherb",
+      "leftovers"
+    ],
+    "moves": [
+      "fakeout",
+      "protect",
+      "psychic",
+      "trickroom"
+    ],
+    "teratypes": []
+  },
+  "rhyperior": {
+    "abilities": [
+      "solidrock",
+      "lightningrod",
+      "reckless"
+    ],
+    "items": [
+      "weaknesspolicy",
+      "assaultvest",
+      "clearamulet"
+    ],
+    "moves": [
+      "rockslide",
+      "protect",
+      "highhorsepower",
+      "earthquake"
+    ],
+    "teratypes": []
+  }
+}
